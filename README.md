@@ -1,4 +1,8 @@
 <!-- readme-standard: 2026-11-02 -->
+> **Unofficial: a preview set up by a friend, not Douglas P Nelson's site.** The real one is <https://dpnelson.com/>. This one is still
+> finding its fit with what Douglas P Nelson is doing, and becomes Douglas P Nelson's only if Douglas P Nelson takes the keys. One word
+> from Douglas P Nelson hands it over or takes it down.
+
 <div align="center">
 
 <img src="docs/assets/readme/banner.svg" width="100%" alt="Douglas P Nelson Coaching: four stops along a road light in turn, the intake steps of discovery, clarity, alignment and action.">
@@ -39,7 +43,7 @@
 
 This private repo is the build workspace. The public preview (`dpnelson-public-preview`) is the filtered output automatically synced on every push to `main`.
 
-**Primary owner:** Douglas P Nelson (`dpnelsons@gmail.com`)
+**Primary owner:** Douglas P Nelson
 **Developer / builder:** Christopher Wilson (`drasticstatic`)
 **AI agents:** Alfred (Claude Code CLI) — primary frontend engineer
 
